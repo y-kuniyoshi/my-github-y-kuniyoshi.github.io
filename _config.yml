@@ -1,0 +1,31 @@
+# Site settings
+title: Yasutaka KUNIYOSHI's Website
+email: yasutakakuniyoshi@gmail.com
+description: >- # this means to ignore newlines until "baseurl:"
+  The personal and professional website of Yasutaka Kuniyoshi, a researcher in Pediatrics, Child Health, and Maternal and Child Health.
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://my-github-y-kuniyoshi.github.io" # the base hostname & protocol for your site
+github_username:  my-github-y-kuniyoshi
+
+# Build settings
+theme: null
+markdown: kramdown
+permalink: pretty
+
+# Pages to include in navigation
+nav_pages:
+  - name: Home
+    url: /
+  - name: News
+    url: /news/
+  - name: Publications
+    url: /publications/
+  - name: Research
+    url: /research/
+  - name: CV
+    url: /cv/
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock

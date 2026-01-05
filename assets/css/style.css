@@ -1,0 +1,173 @@
+/* General Body & Typography */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fdfdfd;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: #222;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Header & Navigation */
+header {
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e5e5;
+  background-color: #fff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5em;
+  float: left;
+}
+
+header h1 a {
+  color: #333;
+}
+header h1 a:hover {
+  text-decoration: none;
+}
+
+header nav {
+  float: right;
+  margin-top: 5px;
+}
+
+header nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+header nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+header nav a {
+  color: #555;
+  font-weight: 500;
+}
+
+header nav a.active {
+  color: #007bff;
+  font-weight: 700;
+}
+
+
+/* Main Content */
+main {
+  flex: 1;
+  padding: 40px 0;
+}
+
+.page-title {
+  margin-top: 0;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+.page-content ul, .page-content ol {
+  padding-left: 20px;
+}
+
+.page-content li {
+  margin-bottom: 10px;
+}
+
+/* CV and Lists */
+.cv-section {
+  margin-bottom: 30px;
+}
+
+.cv-section h2 {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  font-size: 1.4em;
+}
+
+.cv-item {
+  margin-bottom: 15px;
+}
+
+.cv-item .date {
+  font-weight: 600;
+  color: #555;
+  width: 150px;
+  display: inline-block;
+}
+
+.cv-item .title {
+  font-weight: 700;
+}
+
+.cv-item .institution {
+  font-style: italic;
+  color: #666;
+}
+
+/* Publications */
+.publication {
+  margin-bottom: 20px;
+}
+.publication .title {
+  font-weight: bold;
+}
+.publication .authors {
+  font-style: italic;
+}
+.publication .venue {
+  color: #555;
+}
+
+
+/* Footer */
+footer {
+  padding: 20px 0;
+  margin-top: 40px;
+  border-top: 1px solid #e5e5e5;
+  color: #777;
+  font-size: 0.9em;
+  text-align: center;
+  background-color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  header h1, header nav {
+    float: none;
+    text-align: center;
+  }
+  header nav {
+    margin-top: 15px;
+  }
+  header nav ul li {
+    margin: 0 10px;
+  }
+}
