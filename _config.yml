@@ -18,10 +18,8 @@ nav_pages:
     url: /
   - name: News
     url: /news/
-  - name: Publications
-    url: /publications/
-  - name: Research
-    url: /research/
+  - name: Academics
+    url: /academics/
   - name: CV
     url: /cv/
 
